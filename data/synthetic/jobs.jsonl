@@ -1,60 +1,60 @@
-{"created_at":"2024-08-03T06:53:39Z","job_id":"job_001","preferred_skills":["scikit-learn","Kubernetes","React"],"required_skills":["TypeScript","FastAPI","Pandas"],"title":"Full Stack Developer"}
-{"created_at":"2024-10-19T18:07:44Z","job_id":"job_002","preferred_skills":["SQL","AWS","TypeScript"],"required_skills":["FastAPI","Docker","Node.js","Machine Learning"],"title":"Machine Learning Engineer"}
-{"created_at":"2024-12-30T21:41:31Z","job_id":"job_003","preferred_skills":["AWS","Machine Learning","TypeScript"],"required_skills":["React","Docker"],"title":"Data Scientist"}
-{"created_at":"2024-09-07T02:20:10Z","job_id":"job_004","preferred_skills":["FastAPI"],"required_skills":["Node.js","PostgreSQL","Machine Learning"],"title":"Platform Engineer"}
-{"created_at":"2024-12-17T20:21:04Z","job_id":"job_005","preferred_skills":["PostgreSQL","Docker","Node.js"],"required_skills":["Kubernetes","Pandas"],"title":"Platform Engineer"}
-{"created_at":"2024-09-17T13:03:47Z","job_id":"job_006","preferred_skills":["SQL","Kubernetes","Docker"],"required_skills":["AWS","Java","FastAPI","Machine Learning"],"title":"AI Engineer"}
-{"created_at":"2024-10-28T17:07:06Z","job_id":"job_007","preferred_skills":["scikit-learn"],"required_skills":["React","SQL","AWS","FastAPI"],"title":"Platform Engineer"}
-{"created_at":"2024-12-09T17:21:26Z","job_id":"job_008","preferred_skills":["Pandas","Git","scikit-learn"],"required_skills":["Docker","FastAPI","Kubernetes"],"title":"Data Analyst"}
-{"created_at":"2024-10-18T22:40:30Z","job_id":"job_009","preferred_skills":["TypeScript","Docker","Python"],"required_skills":["AWS","Node.js","FastAPI","Pandas"],"title":"Platform Engineer"}
-{"created_at":"2024-09-23T03:08:46Z","job_id":"job_010","preferred_skills":["TypeScript","AWS","Python"],"required_skills":["React","Docker"],"title":"Platform Engineer"}
-{"created_at":"2024-12-13T08:48:39Z","job_id":"job_011","preferred_skills":["AWS","Java","PostgreSQL"],"required_skills":["Node.js","scikit-learn","Python","Docker"],"title":"Machine Learning Engineer"}
-{"created_at":"2024-08-23T20:00:43Z","job_id":"job_012","preferred_skills":["Python","PostgreSQL","SQL"],"required_skills":["Kubernetes","Java"],"title":"Full Stack Developer"}
-{"created_at":"2024-08-28T10:48:24Z","job_id":"job_013","preferred_skills":["Docker"],"required_skills":["Kubernetes","FastAPI","Pandas","React"],"title":"AI Engineer"}
-{"created_at":"2024-08-14T19:09:06Z","job_id":"job_014","preferred_skills":["Python"],"required_skills":["PostgreSQL","Pandas"],"title":"Software Engineer"}
-{"created_at":"2024-09-14T15:08:21Z","job_id":"job_015","preferred_skills":["Docker"],"required_skills":["Python","SQL","TypeScript"],"title":"Data Scientist"}
-{"created_at":"2024-10-17T15:38:14Z","job_id":"job_016","preferred_skills":["Docker"],"required_skills":["Git","TypeScript"],"title":"AI Engineer"}
-{"created_at":"2024-09-19T03:29:29Z","job_id":"job_017","preferred_skills":["Python","Node.js"],"required_skills":["Pandas","React","TypeScript"],"title":"Machine Learning Engineer"}
-{"created_at":"2024-08-17T21:39:11Z","job_id":"job_018","preferred_skills":["SQL","TypeScript","Git"],"required_skills":["Pandas","PostgreSQL"],"title":"Data Analyst"}
-{"created_at":"2024-09-05T05:11:54Z","job_id":"job_019","preferred_skills":["Docker"],"required_skills":["AWS","Java"],"title":"Data Scientist"}
-{"created_at":"2024-09-30T23:03:27Z","job_id":"job_020","preferred_skills":["Node.js","scikit-learn"],"required_skills":["Docker","Kubernetes"],"title":"Data Analyst"}
-{"created_at":"2024-07-30T06:46:51Z","job_id":"job_021","preferred_skills":["TypeScript"],"required_skills":["Java","FastAPI"],"title":"AI Engineer"}
-{"created_at":"2024-12-08T01:40:58Z","job_id":"job_022","preferred_skills":["TypeScript","Node.js","Python"],"required_skills":["Docker","Pandas","Machine Learning","scikit-learn"],"title":"Backend Engineer"}
-{"created_at":"2024-11-02T20:02:11Z","job_id":"job_023","preferred_skills":["Node.js","Pandas","TypeScript"],"required_skills":["Python","Git"],"title":"Machine Learning Engineer"}
-{"created_at":"2024-11-30T17:53:54Z","job_id":"job_024","preferred_skills":["AWS","FastAPI","React"],"required_skills":["PostgreSQL","scikit-learn"],"title":"Backend Engineer"}
-{"created_at":"2024-08-23T17:00:59Z","job_id":"job_025","preferred_skills":["Docker","SQL"],"required_skills":["FastAPI","Git"],"title":"Backend Engineer"}
-{"created_at":"2024-11-05T13:27:38Z","job_id":"job_026","preferred_skills":["scikit-learn","Pandas"],"required_skills":["TypeScript","Python","Kubernetes","Java"],"title":"Machine Learning Engineer"}
-{"created_at":"2024-12-07T02:28:27Z","job_id":"job_027","preferred_skills":["Kubernetes","Pandas","Java"],"required_skills":["SQL","Docker","scikit-learn","FastAPI"],"title":"Platform Engineer"}
-{"created_at":"2024-10-05T11:50:16Z","job_id":"job_028","preferred_skills":["Machine Learning","React","Java"],"required_skills":["Pandas","FastAPI","SQL","Docker"],"title":"Software Engineer"}
-{"created_at":"2024-07-28T03:50:47Z","job_id":"job_029","preferred_skills":["Kubernetes","Machine Learning","scikit-learn"],"required_skills":["Git","Pandas","Docker"],"title":"Platform Engineer"}
-{"created_at":"2024-11-08T06:34:43Z","job_id":"job_030","preferred_skills":["AWS","scikit-learn"],"required_skills":["React","Machine Learning","Python"],"title":"AI Engineer"}
-{"created_at":"2024-10-23T08:08:35Z","job_id":"job_031","preferred_skills":["Java","scikit-learn"],"required_skills":["Machine Learning","Pandas","PostgreSQL"],"title":"Software Engineer"}
-{"created_at":"2024-07-21T12:57:38Z","job_id":"job_032","preferred_skills":["TypeScript"],"required_skills":["Node.js","Java","SQL"],"title":"Machine Learning Engineer"}
-{"created_at":"2024-07-11T18:29:19Z","job_id":"job_033","preferred_skills":["Docker","AWS","SQL"],"required_skills":["TypeScript","scikit-learn","Machine Learning"],"title":"Machine Learning Engineer"}
-{"created_at":"2024-08-04T15:16:02Z","job_id":"job_034","preferred_skills":["Python","Pandas","Kubernetes"],"required_skills":["TypeScript","Java"],"title":"AI Engineer"}
-{"created_at":"2024-10-16T18:49:31Z","job_id":"job_035","preferred_skills":["Kubernetes","PostgreSQL","AWS"],"required_skills":["FastAPI","Python","Java","Docker"],"title":"Platform Engineer"}
-{"created_at":"2024-09-25T16:35:49Z","job_id":"job_036","preferred_skills":["PostgreSQL","Docker","Machine Learning"],"required_skills":["scikit-learn","Kubernetes"],"title":"Software Engineer"}
-{"created_at":"2024-07-20T08:07:06Z","job_id":"job_037","preferred_skills":["scikit-learn"],"required_skills":["SQL","React","AWS","Java"],"title":"Full Stack Developer"}
-{"created_at":"2024-11-27T05:07:23Z","job_id":"job_038","preferred_skills":["Git"],"required_skills":["Pandas","Machine Learning","Kubernetes","Java"],"title":"Backend Engineer"}
-{"created_at":"2024-08-06T03:16:54Z","job_id":"job_039","preferred_skills":["Java","React","Python"],"required_skills":["Git","Pandas","Machine Learning","PostgreSQL"],"title":"Full Stack Developer"}
-{"created_at":"2024-09-22T10:28:48Z","job_id":"job_040","preferred_skills":["React","Python"],"required_skills":["FastAPI","SQL","Docker"],"title":"Full Stack Developer"}
-{"created_at":"2024-12-11T22:56:12Z","job_id":"job_041","preferred_skills":["Python"],"required_skills":["React","Node.js","TypeScript"],"title":"Platform Engineer"}
-{"created_at":"2024-10-19T20:38:22Z","job_id":"job_042","preferred_skills":["TypeScript","Kubernetes"],"required_skills":["Java","Pandas","Docker","PostgreSQL"],"title":"Backend Engineer"}
-{"created_at":"2024-10-19T22:10:51Z","job_id":"job_043","preferred_skills":["Kubernetes"],"required_skills":["React","AWS","Git","Pandas"],"title":"Data Scientist"}
-{"created_at":"2024-07-12T17:28:45Z","job_id":"job_044","preferred_skills":["AWS","Git"],"required_skills":["Java","React"],"title":"Software Engineer"}
-{"created_at":"2024-09-23T02:03:50Z","job_id":"job_045","preferred_skills":["AWS"],"required_skills":["Python","Java","Machine Learning","Node.js"],"title":"Machine Learning Engineer"}
-{"created_at":"2024-08-25T15:00:21Z","job_id":"job_046","preferred_skills":["Java"],"required_skills":["Docker","FastAPI","Machine Learning","Kubernetes"],"title":"Machine Learning Engineer"}
-{"created_at":"2024-08-22T21:12:11Z","job_id":"job_047","preferred_skills":["TypeScript","SQL"],"required_skills":["React","Kubernetes"],"title":"Software Engineer"}
-{"created_at":"2024-12-27T15:23:38Z","job_id":"job_048","preferred_skills":["TypeScript"],"required_skills":["Node.js","FastAPI","Git"],"title":"AI Engineer"}
-{"created_at":"2024-07-12T00:34:56Z","job_id":"job_049","preferred_skills":["PostgreSQL","Docker","TypeScript"],"required_skills":["Python","Machine Learning"],"title":"Data Analyst"}
-{"created_at":"2024-09-06T14:47:30Z","job_id":"job_050","preferred_skills":["PostgreSQL"],"required_skills":["Machine Learning","Python","scikit-learn","Docker"],"title":"AI Engineer"}
-{"created_at":"2024-09-05T05:23:05Z","job_id":"job_051","preferred_skills":["AWS","Machine Learning","Docker"],"required_skills":["Pandas","Python","PostgreSQL","Kubernetes"],"title":"Software Engineer"}
-{"created_at":"2024-07-30T16:49:15Z","job_id":"job_052","preferred_skills":["Java"],"required_skills":["TypeScript","Node.js","Machine Learning"],"title":"Backend Engineer"}
-{"created_at":"2024-07-05T21:31:43Z","job_id":"job_053","preferred_skills":["Pandas","AWS","FastAPI"],"required_skills":["TypeScript","Kubernetes","Machine Learning","Git"],"title":"Platform Engineer"}
-{"created_at":"2024-12-06T07:50:31Z","job_id":"job_054","preferred_skills":["Node.js"],"required_skills":["Git","scikit-learn","SQL"],"title":"AI Engineer"}
-{"created_at":"2024-09-05T10:06:51Z","job_id":"job_055","preferred_skills":["Pandas","Kubernetes","Java"],"required_skills":["Python","FastAPI"],"title":"Backend Engineer"}
-{"created_at":"2024-12-13T21:42:12Z","job_id":"job_056","preferred_skills":["PostgreSQL","Python","Pandas"],"required_skills":["Machine Learning","Node.js"],"title":"Machine Learning Engineer"}
-{"created_at":"2024-10-21T01:54:58Z","job_id":"job_057","preferred_skills":["Python","TypeScript","Node.js"],"required_skills":["Pandas","Machine Learning","Git"],"title":"AI Engineer"}
-{"created_at":"2024-10-24T22:28:07Z","job_id":"job_058","preferred_skills":["FastAPI","Node.js"],"required_skills":["PostgreSQL","Java"],"title":"AI Engineer"}
-{"created_at":"2024-09-30T08:21:39Z","job_id":"job_059","preferred_skills":["SQL","React","Machine Learning"],"required_skills":["Kubernetes","PostgreSQL","scikit-learn","TypeScript"],"title":"Data Scientist"}
-{"created_at":"2024-11-11T22:32:31Z","job_id":"job_060","preferred_skills":["Docker"],"required_skills":["scikit-learn","TypeScript"],"title":"AI Engineer"}
+{"created_at":"2024-07-22T10:55:49Z","job_id":"job_001","min_years_exp":2,"preferred_skills":["Git","scikit-learn"],"required_skills":["SQL","AWS","Python"],"title":"Full Stack Developer"}
+{"created_at":"2024-10-12T14:40:57Z","job_id":"job_002","min_years_exp":2,"preferred_skills":["Kubernetes","React","TypeScript"],"required_skills":["Java","JavaScript","PostgreSQL"],"title":"Frontend Developer"}
+{"created_at":"2024-09-30T12:27:25Z","job_id":"job_003","min_years_exp":5,"preferred_skills":["Git","PostgreSQL","Pandas"],"required_skills":["AWS","Machine Learning","Python","Docker"],"title":"Full Stack Developer"}
+{"created_at":"2024-08-22T10:27:31Z","job_id":"job_004","min_years_exp":5,"preferred_skills":["Python","Git","Pandas"],"required_skills":["JavaScript","Docker","Kubernetes"],"title":"Cloud Engineer"}
+{"created_at":"2024-12-07T11:55:51Z","job_id":"job_005","min_years_exp":1,"preferred_skills":["React"],"required_skills":["Node.js","Java","PostgreSQL","AWS"],"title":"Full Stack Developer"}
+{"created_at":"2024-11-11T22:09:45Z","job_id":"job_006","min_years_exp":1,"preferred_skills":["AWS","Node.js","Pandas"],"required_skills":["Kubernetes","Java"],"title":"Cloud Engineer"}
+{"created_at":"2024-10-04T00:49:59Z","job_id":"job_007","min_years_exp":2,"preferred_skills":["FastAPI","Pandas","Machine Learning"],"required_skills":["JavaScript","Java","Docker"],"title":"Frontend Developer"}
+{"created_at":"2024-09-09T20:31:41Z","job_id":"job_008","min_years_exp":5,"preferred_skills":["React","scikit-learn"],"required_skills":["Kubernetes","Java"],"title":"Cloud Engineer"}
+{"created_at":"2024-07-14T02:16:12Z","job_id":"job_009","min_years_exp":2,"preferred_skills":["TypeScript"],"required_skills":["React","FastAPI"],"title":"Frontend Developer"}
+{"created_at":"2024-11-28T13:29:28Z","job_id":"job_010","min_years_exp":3,"preferred_skills":["FastAPI","Pandas","TypeScript"],"required_skills":["Kubernetes","Node.js","Docker"],"title":"Data Analyst"}
+{"created_at":"2024-07-12T06:17:02Z","job_id":"job_011","min_years_exp":0,"preferred_skills":["Kubernetes","TypeScript","AWS"],"required_skills":["PostgreSQL","JavaScript","FastAPI"],"title":"AI Engineer"}
+{"created_at":"2024-07-26T06:42:20Z","job_id":"job_012","min_years_exp":0,"preferred_skills":["SQL","Docker"],"required_skills":["AWS","Python","Pandas"],"title":"Platform Engineer"}
+{"created_at":"2024-12-05T21:43:06Z","job_id":"job_013","min_years_exp":0,"preferred_skills":["TypeScript","PostgreSQL"],"required_skills":["FastAPI","Node.js","Kubernetes"],"title":"Full Stack Developer"}
+{"created_at":"2024-08-28T15:29:48Z","job_id":"job_014","min_years_exp":3,"preferred_skills":["Node.js","Pandas"],"required_skills":["TypeScript","PostgreSQL","Kubernetes"],"title":"Cloud Engineer"}
+{"created_at":"2024-08-06T12:30:17Z","job_id":"job_015","min_years_exp":3,"preferred_skills":["scikit-learn"],"required_skills":["Docker","AWS"],"title":"Software Engineer"}
+{"created_at":"2024-10-14T16:05:21Z","job_id":"job_016","min_years_exp":2,"preferred_skills":["JavaScript"],"required_skills":["Pandas","Kubernetes","Python","Machine Learning"],"title":"Frontend Developer"}
+{"created_at":"2024-11-13T13:17:28Z","job_id":"job_017","min_years_exp":1,"preferred_skills":["scikit-learn"],"required_skills":["Python","JavaScript"],"title":"Data Analyst"}
+{"created_at":"2024-07-25T02:10:58Z","job_id":"job_018","min_years_exp":2,"preferred_skills":["PostgreSQL","Node.js"],"required_skills":["TypeScript","Python"],"title":"Platform Engineer"}
+{"created_at":"2024-10-06T09:00:27Z","job_id":"job_019","min_years_exp":3,"preferred_skills":["Python","Node.js","Docker"],"required_skills":["PostgreSQL","Git","Java"],"title":"Cloud Engineer"}
+{"created_at":"2024-11-06T15:28:50Z","job_id":"job_020","min_years_exp":2,"preferred_skills":["SQL","TypeScript","JavaScript"],"required_skills":["scikit-learn","FastAPI"],"title":"Machine Learning Engineer"}
+{"created_at":"2024-07-18T13:34:21Z","job_id":"job_021","min_years_exp":5,"preferred_skills":["scikit-learn"],"required_skills":["PostgreSQL","Python"],"title":"Full Stack Developer"}
+{"created_at":"2024-12-28T02:32:58Z","job_id":"job_022","min_years_exp":3,"preferred_skills":["Node.js"],"required_skills":["AWS","Git"],"title":"Frontend Developer"}
+{"created_at":"2024-11-12T23:46:32Z","job_id":"job_023","min_years_exp":0,"preferred_skills":["Kubernetes"],"required_skills":["Python","AWS","JavaScript","Git"],"title":"Full Stack Developer"}
+{"created_at":"2024-11-13T01:36:04Z","job_id":"job_024","min_years_exp":2,"preferred_skills":["Docker","scikit-learn"],"required_skills":["FastAPI","Pandas","TypeScript","Git"],"title":"Software Engineer"}
+{"created_at":"2024-12-30T13:45:29Z","job_id":"job_025","min_years_exp":5,"preferred_skills":["FastAPI","Git","AWS"],"required_skills":["TypeScript","Node.js"],"title":"Machine Learning Engineer"}
+{"created_at":"2024-10-27T16:48:17Z","job_id":"job_026","min_years_exp":3,"preferred_skills":["Node.js","scikit-learn","Java"],"required_skills":["Pandas","Machine Learning","Git","FastAPI"],"title":"Machine Learning Engineer"}
+{"created_at":"2024-12-02T21:16:44Z","job_id":"job_027","min_years_exp":2,"preferred_skills":["PostgreSQL","TypeScript"],"required_skills":["Git","Kubernetes","Node.js"],"title":"Full Stack Developer"}
+{"created_at":"2024-08-26T17:36:44Z","job_id":"job_028","min_years_exp":1,"preferred_skills":["Machine Learning","Kubernetes","Docker"],"required_skills":["AWS","TypeScript","Python","PostgreSQL"],"title":"Data Analyst"}
+{"created_at":"2024-08-16T12:09:35Z","job_id":"job_029","min_years_exp":0,"preferred_skills":["Machine Learning","TypeScript"],"required_skills":["FastAPI","Node.js","Docker"],"title":"Cloud Engineer"}
+{"created_at":"2024-07-08T23:16:50Z","job_id":"job_030","min_years_exp":5,"preferred_skills":["TypeScript"],"required_skills":["Docker","SQL","Pandas","Kubernetes"],"title":"Software Engineer"}
+{"created_at":"2024-12-07T03:44:14Z","job_id":"job_031","min_years_exp":0,"preferred_skills":["PostgreSQL","React","Docker"],"required_skills":["Pandas","Machine Learning","Node.js","JavaScript"],"title":"Software Engineer"}
+{"created_at":"2024-11-18T20:13:25Z","job_id":"job_032","min_years_exp":2,"preferred_skills":["Kubernetes"],"required_skills":["Machine Learning","Pandas","PostgreSQL","scikit-learn"],"title":"Machine Learning Engineer"}
+{"created_at":"2024-09-09T07:02:34Z","job_id":"job_033","min_years_exp":2,"preferred_skills":["Docker","SQL"],"required_skills":["AWS","Pandas","Kubernetes"],"title":"Data Scientist"}
+{"created_at":"2024-09-02T11:32:23Z","job_id":"job_034","min_years_exp":5,"preferred_skills":["Python","Pandas"],"required_skills":["TypeScript","Kubernetes","Java"],"title":"Cloud Engineer"}
+{"created_at":"2024-09-20T02:46:25Z","job_id":"job_035","min_years_exp":0,"preferred_skills":["Machine Learning"],"required_skills":["scikit-learn","TypeScript"],"title":"AI Engineer"}
+{"created_at":"2024-10-13T13:01:41Z","job_id":"job_036","min_years_exp":1,"preferred_skills":["React"],"required_skills":["Kubernetes","Python","scikit-learn"],"title":"Platform Engineer"}
+{"created_at":"2024-08-31T11:10:27Z","job_id":"job_037","min_years_exp":3,"preferred_skills":["Java"],"required_skills":["TypeScript","JavaScript","SQL","Pandas"],"title":"Platform Engineer"}
+{"created_at":"2024-11-21T08:12:27Z","job_id":"job_038","min_years_exp":3,"preferred_skills":["Python"],"required_skills":["Git","scikit-learn"],"title":"Data Scientist"}
+{"created_at":"2024-08-30T23:44:03Z","job_id":"job_039","min_years_exp":5,"preferred_skills":["JavaScript"],"required_skills":["SQL","AWS"],"title":"AI Engineer"}
+{"created_at":"2024-08-12T02:52:55Z","job_id":"job_040","min_years_exp":5,"preferred_skills":["Python","scikit-learn"],"required_skills":["PostgreSQL","Docker","AWS"],"title":"Full Stack Developer"}
+{"created_at":"2024-11-18T01:31:32Z","job_id":"job_041","min_years_exp":0,"preferred_skills":["Node.js","Java","PostgreSQL"],"required_skills":["Python","TypeScript","SQL"],"title":"Full Stack Developer"}
+{"created_at":"2024-12-19T07:44:26Z","job_id":"job_042","min_years_exp":2,"preferred_skills":["PostgreSQL","Kubernetes"],"required_skills":["Pandas","Node.js","JavaScript","Java"],"title":"Backend Engineer"}
+{"created_at":"2024-10-27T09:34:27Z","job_id":"job_043","min_years_exp":5,"preferred_skills":["Kubernetes","Git"],"required_skills":["FastAPI","Node.js"],"title":"Frontend Developer"}
+{"created_at":"2024-12-28T06:52:21Z","job_id":"job_044","min_years_exp":1,"preferred_skills":["scikit-learn","React"],"required_skills":["Node.js","SQL","AWS"],"title":"AI Engineer"}
+{"created_at":"2024-09-25T00:14:14Z","job_id":"job_045","min_years_exp":0,"preferred_skills":["React"],"required_skills":["AWS","Pandas"],"title":"Cloud Engineer"}
+{"created_at":"2024-08-04T05:42:58Z","job_id":"job_046","min_years_exp":3,"preferred_skills":["PostgreSQL","TypeScript","Python"],"required_skills":["React","SQL"],"title":"Data Scientist"}
+{"created_at":"2024-08-20T01:32:00Z","job_id":"job_047","min_years_exp":0,"preferred_skills":["TypeScript"],"required_skills":["Java","FastAPI","Python","Git"],"title":"Data Analyst"}
+{"created_at":"2024-08-17T17:03:26Z","job_id":"job_048","min_years_exp":2,"preferred_skills":["Java","FastAPI"],"required_skills":["Kubernetes","AWS"],"title":"Software Engineer"}
+{"created_at":"2024-08-25T08:36:21Z","job_id":"job_049","min_years_exp":3,"preferred_skills":["PostgreSQL","Python","Node.js"],"required_skills":["Docker","Pandas"],"title":"Machine Learning Engineer"}
+{"created_at":"2024-08-14T10:18:24Z","job_id":"job_050","min_years_exp":0,"preferred_skills":["Docker"],"required_skills":["Machine Learning","FastAPI","TypeScript","Pandas"],"title":"Frontend Developer"}
+{"created_at":"2024-11-23T05:06:02Z","job_id":"job_051","min_years_exp":1,"preferred_skills":["Git"],"required_skills":["React","Node.js","Java","PostgreSQL"],"title":"Cloud Engineer"}
+{"created_at":"2024-09-26T14:49:10Z","job_id":"job_052","min_years_exp":0,"preferred_skills":["Node.js","JavaScript"],"required_skills":["Docker","SQL","Pandas"],"title":"Frontend Developer"}
+{"created_at":"2024-07-08T21:37:58Z","job_id":"job_053","min_years_exp":0,"preferred_skills":["Python"],"required_skills":["scikit-learn","SQL"],"title":"Machine Learning Engineer"}
+{"created_at":"2024-08-13T11:56:57Z","job_id":"job_054","min_years_exp":5,"preferred_skills":["Kubernetes"],"required_skills":["scikit-learn","JavaScript"],"title":"Machine Learning Engineer"}
+{"created_at":"2024-10-02T20:18:39Z","job_id":"job_055","min_years_exp":2,"preferred_skills":["FastAPI"],"required_skills":["React","TypeScript","Node.js","Git"],"title":"Data Scientist"}
+{"created_at":"2024-10-23T01:16:41Z","job_id":"job_056","min_years_exp":0,"preferred_skills":["scikit-learn"],"required_skills":["React","Kubernetes"],"title":"Data Scientist"}
+{"created_at":"2024-08-25T04:32:30Z","job_id":"job_057","min_years_exp":0,"preferred_skills":["Python"],"required_skills":["Git","Docker","Pandas","Java"],"title":"Backend Engineer"}
+{"created_at":"2024-12-09T21:30:16Z","job_id":"job_058","min_years_exp":2,"preferred_skills":["Node.js","Java","Docker"],"required_skills":["SQL","scikit-learn","TypeScript","AWS"],"title":"Backend Engineer"}
+{"created_at":"2024-12-10T01:07:06Z","job_id":"job_059","min_years_exp":3,"preferred_skills":["TypeScript","FastAPI"],"required_skills":["PostgreSQL","AWS","Node.js"],"title":"Backend Engineer"}
+{"created_at":"2024-09-29T06:34:20Z","job_id":"job_060","min_years_exp":3,"preferred_skills":["JavaScript"],"required_skills":["Java","Kubernetes"],"title":"Cloud Engineer"}
